@@ -15,7 +15,7 @@
 <body>
     <video class="hero-video" autoplay muted loop playsinline preload="auto" disablepictureinpicture
         aria-hidden="true" tabindex="-1">
-        <source src="assets/video/hero.mp4" type="video/mp4">
+        <source src="assets/video/hero.mp4" type="video/mp4" data-desktop="assets/video/video1.mp4">
     </video>
     <div class="hero-shade"></div>
 
@@ -31,8 +31,8 @@
                                 href="#quem-somos">Professores</a><a href="#horarios">Horários e planos</a></div>
                     </li>
                     <li><button aria-haspopup="true">Sobre o Muay Thai</button>
-                        <div class="sub"><a href="#modalidades">História</a><a href="#modalidades">Regras</a><a
-                                href="#modalidades">Modalidades de treino</a></div>
+                        <div class="sub"><a href="#quem-somos">História</a><a href="#quem-somos">Regras</a><a
+                                href="#horarios">Turmas e horários</a></div>
                     </li>
                     <li><a href="#noticias">Notícias</a></li>
                     <li><button aria-haspopup="true">Atletas</button>
@@ -61,7 +61,7 @@
                     <h1>Treine como <span>campeão</span></h1>
                     <p>Aulas para iniciantes, avançados e atletas de competição, com acompanhamento direto do mestre.
                     </p>
-                    <a class="btn" href="#modalidades">Conhecer as turmas</a>
+                    <a class="btn" href="#horarios">Conhecer as turmas</a>
                 </div>
                 <div class="slide">
                     <h1>Uma equipe, <span>um</span> tigre</h1>
@@ -93,7 +93,7 @@
                         <h3>Valores</h3>
                         <p>Respeito, disciplina e superação.</p>
                     </a>
-                    <a class="tile" href="#modalidades">
+                    <a class="tile" href="#horarios">
                         <h3>Método</h3>
                         <p>Como estruturamos cada aula.</p>
                     </a>
@@ -105,40 +105,39 @@
             </div>
         </section>
 
-        <section id="modalidades" class="band">
+        <section id="equipe" class="band">
             <div class="wrap">
-                <h2>Modalidades de treino</h2>
-                <p class="lead">Escolha a turma que combina com o seu objetivo. Todas começam com aquecimento, técnica e
-                    condicionamento.</p>
-                <div class="cards">
-                    <article class="card">
-                        <div class="thumb">Iniciantes</div>
-                        <div class="t">
-                            <h3>Muay Thai base</h3>
-                            <p>Posição, chutes, joelhadas, cotoveladas e defesa. Ideal para quem nunca lutou.</p>
+                <h2>Amigos e Alunos</h2>
+                <div class="cube-carousel" role="region" aria-roledescription="carrossel" aria-label="Fotos da equipe por ano">
+                    <div class="cube-stage" id="stage">
+                        <div class="cube" id="cube">
+                            <figure class="face" style="--r:0deg">
+                                <img src="assets/img/equipe-2026.jpg" width="1440" height="960" decoding="async"
+                                    alt="Alunos e professores da Martinho Fight Team reunidos no tatame após o treino, em 2026">
+                                <figcaption><time datetime="2026-04-13">13/04/2026</time></figcaption>
+                            </figure>
+                            <figure class="face" style="--r:90deg">
+                                <img src="assets/img/equipe-2025.jpg" width="1440" height="857" loading="lazy" decoding="async"
+                                    alt="Alunos e professores da Martinho Fight Team no tatame, incluindo uma criança, em 2025">
+                                <figcaption>2025</figcaption>
+                            </figure>
+                            <figure class="face" style="--r:180deg">
+                                <img src="assets/img/equipe-2024.jpg" width="1170" height="680" loading="lazy" decoding="async"
+                                    alt="Equipe da Martinho Fight Team com sacolas da academia em um treino ao ar livre, em 2024">
+                                <figcaption>2024</figcaption>
+                            </figure>
+                            <div class="face cta" style="--r:270deg">
+                                <span class="mark" role="img" aria-label="Logo do tigre"></span>
+                                <h3>Venha treinar com a gente</h3>
+                                <a class="btn" href="#contato">Agendar aula experimental</a>
+                            </div>
                         </div>
-                    </article>
-                    <article class="card">
-                        <div class="thumb">Avançado</div>
-                        <div class="t">
-                            <h3>Técnica e sparring</h3>
-                            <p>Combinações, clinch e sparring controlado para evoluir com segurança.</p>
-                        </div>
-                    </article>
-                    <article class="card">
-                        <div class="thumb">Competição</div>
-                        <div class="t">
-                            <h3>Equipe de luta</h3>
-                            <p>Preparação física e tática para atletas que sobem ao ringue.</p>
-                        </div>
-                    </article>
-                    <article class="card">
-                        <div class="thumb">Kids</div>
-                        <div class="t">
-                            <h3>Muay Thai infantil</h3>
-                            <p>Coordenação, foco e respeito em aulas adaptadas para crianças.</p>
-                        </div>
-                    </article>
+                    </div>
+                    <div class="cube-ctrl">
+                        <button type="button" id="prev" aria-label="Foto anterior">&#8592;</button>
+                        <div class="cdots" id="cdots"></div>
+                        <button type="button" id="next" aria-label="Próxima foto">&#8594;</button>
+                    </div>
                 </div>
             </div>
         </section>
@@ -320,7 +319,6 @@
                     <h3>Academia</h3>
                     <ul>
                         <li><a href="#quem-somos">Quem somos</a></li>
-                        <li><a href="#modalidades">Modalidades</a></li>
                         <li><a href="#horarios">Horários</a></li>
                     </ul>
                 </div>
