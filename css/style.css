@@ -788,3 +788,10 @@ footer {
 footer h3 {
     color: #fff
 }
+
+/* mobile: espaço entre os botões da hero quando quebram de linha */
+@media (max-width: 900px) {
+    .hero .btn {
+        margin-bottom: 1rem
+    }
+}
